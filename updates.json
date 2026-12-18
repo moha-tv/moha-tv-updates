@@ -1,0 +1,16 @@
+{
+  "clean": {
+    "versionCode": 8,
+    "versionName": "1.7",
+    "url": "https://github.com/moha-tv/moha-tv-updates/releases/latest/download/moha-tv-cleantv-commercial.apk",
+    "urlPersonal": "https://github.com/moha-tv/moha-tv-updates/releases/latest/download/moha-tv-cleantv.apk",
+    "notes": "تحديثات تلقائية داخل اللانشر: فحص يومي هادئ، تحميل بتقدم، وتحقق من التوقيع قبل التثبيت."
+  },
+  "afnon": {
+    "versionCode": 11,
+    "versionName": "2.0",
+    "url": "https://github.com/moha-tv/moha-tv-updates/releases/latest/download/moha-tv-afnon-commercial.apk",
+    "urlPersonal": "https://github.com/moha-tv/moha-tv-updates/releases/latest/download/moha-tv-afnon.apk",
+    "notes": "تحديثات تلقائية داخل اللانشر: فحص يومي هادئ، تحميل بتقدم، وتحقق من التوقيع قبل التثبيت."
+  }
+}
